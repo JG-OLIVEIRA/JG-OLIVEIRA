@@ -27,27 +27,27 @@ Aprendo construindo. Por isso este perfil funciona como um **diário de aprendiz
 
 Cada etapa abaixo é um degrau: o que eu construí e o que aquilo me ensinou.
 
-### 1. Primeiros passos com Spring Boot · 2024
+### 1. Primeiros passos com Spring Boot
 **[planner-api](https://github.com/JG-OLIVEIRA/planner-api)**, feito durante o Next Level Week.
 > Aprendi a estrutura de uma API REST com Spring Boot: controllers, repositórios com Spring Data JPA e migrações de banco com Flyway.
 
-### 2. Segurança e infraestrutura · abr–mai 2026
+### 2. Segurança e infraestrutura 
 **[auth-service](https://github.com/JG-OLIVEIRA/auth-service)** e **[auth-service-infra](https://github.com/JG-OLIVEIRA/auth-service-infra)**
 > Aprendi como funcionam tokens JWT, opacos e criptografados, controle de acesso por papéis e como subir infraestrutura na AWS (EC2, ECR e S3) com Terraform.
 
-### 3. Microsserviços e mensageria · mai–jul 2026
+### 3. Microsserviços e mensageria
 **[email-service](https://github.com/JG-OLIVEIRA/email-service)** · **[product-service](https://github.com/JG-OLIVEIRA/product-service)** · **[order-service](https://github.com/JG-OLIVEIRA/order-service)** · **[inventory-service](https://github.com/JG-OLIVEIRA/inventory-service)** · **[api-gateway](https://github.com/JG-OLIVEIRA/api-gateway)** · **[notification-service](https://github.com/JG-OLIVEIRA/notification-service)**
 > Aprendi a dividir um sistema em serviços independentes, a comunicar por eventos com RabbitMQ e Kafka, a definir contratos de eventos com Avro e Schema Registry e a usar circuit breaker para que a falha de um serviço não derrube os outros.
 
-### 4. Juntando tudo numa plataforma · ago 2026
+### 4. Juntando tudo numa plataforma
 **[popverse-platform](https://github.com/JG-OLIVEIRA/popverse-platform)**
 > Aprendi a orquestrar vários serviços com Docker Compose e Kubernetes, centralizar a autenticação com Keycloak e enxergar o sistema inteiro com métricas, logs e tracing (Prometheus, Grafana, Loki e Tempo).
 
-### 5. Arquitetura e qualidade de código · out–nov 2026
+### 5. Arquitetura e qualidade de código
 **[currency-converter](https://github.com/JG-OLIVEIRA/currency-converter)** · **[online-book-store](https://github.com/JG-OLIVEIRA/online-book-store)** · **[number-guesser-game](https://github.com/JG-OLIVEIRA/number-guesser-game)**
 > Aprendi arquitetura hexagonal, separando o domínio do framework, a buscar 100% de cobertura de testes com JaCoCo, a consumir APIs externas com WebClient e a criar interfaces desktop com JavaFX.
 
-### 6. Saindo da zona de conforto · dez 2026
+### 6. Saindo da zona de conforto
 **[basic-calculator](https://github.com/JG-OLIVEIRA/basic-calculator)** · **[dashboard-world-cup](https://github.com/JG-OLIVEIRA/dashboard-world-cup)** · **[snake-game](https://github.com/JG-OLIVEIRA/snake-game)** · **[weather-app](https://github.com/JG-OLIVEIRA/weather-app)** · **[claude-code-academy](https://github.com/JG-OLIVEIRA/claude-code-academy)** · **[budget-tracker](https://github.com/JG-OLIVEIRA/budget-tracker)** · **[python-lab](https://github.com/JG-OLIVEIRA/python-lab)**
 > Estou aprendendo novas linguagens e ferramentas: Python, JavaScript no navegador, TypeScript com Next.js e Supabase, e desenvolvimento assistido por IA.
 
