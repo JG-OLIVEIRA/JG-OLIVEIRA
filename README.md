@@ -27,9 +27,11 @@ Aprendo construindo. Por isso este perfil funciona como um **diário de aprendiz
 
 Cada etapa abaixo é um degrau: o que eu construí e o que aquilo me ensinou.
 
+## Java
+
 ### 1. Primeiros passos com Spring Boot
 **[planner-api](https://github.com/JG-OLIVEIRA/planner-api)**, feito durante o Next Level Week.
-> Aprendi a estrutura de uma API REST com Spring Boot: controllers, repositórios com Spring Data JPA e migrações de banco com Flyway.
+> Estrutura de uma API REST com Spring Boot: controllers, repositórios com Spring Data JPA e migrações de banco com Flyway.
 
 ### 2. Segurança e infraestrutura 
 **[auth-service](https://github.com/JG-OLIVEIRA/auth-service)** e **[auth-service-infra](https://github.com/JG-OLIVEIRA/auth-service-infra)**
@@ -47,7 +49,9 @@ Cada etapa abaixo é um degrau: o que eu construí e o que aquilo me ensinou.
 **[currency-converter](https://github.com/JG-OLIVEIRA/currency-converter)** · **[online-book-store](https://github.com/JG-OLIVEIRA/online-book-store)** · **[number-guesser-game](https://github.com/JG-OLIVEIRA/number-guesser-game)**
 > Aprendi arquitetura hexagonal, separando o domínio do framework, a buscar 100% de cobertura de testes com JaCoCo, a consumir APIs externas com WebClient e a criar interfaces desktop com JavaFX.
 
-### 6. Saindo da zona de conforto
+## Engenharia de Dados e Inteligência Artificial
+
+### 1. Fundamentos
 **[basic-calculator](https://github.com/JG-OLIVEIRA/basic-calculator)** · **[dashboard-world-cup](https://github.com/JG-OLIVEIRA/dashboard-world-cup)** · **[snake-game](https://github.com/JG-OLIVEIRA/snake-game)** · **[weather-app](https://github.com/JG-OLIVEIRA/weather-app)** · **[claude-code-academy](https://github.com/JG-OLIVEIRA/claude-code-academy)** · **[budget-tracker](https://github.com/JG-OLIVEIRA/budget-tracker)** · **[python-lab](https://github.com/JG-OLIVEIRA/python-lab)**
 > Estou aprendendo novas linguagens e ferramentas: Python, JavaScript no navegador, TypeScript com Next.js e Supabase, e desenvolvimento assistido por IA.
 
