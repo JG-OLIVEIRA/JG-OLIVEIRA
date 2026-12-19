@@ -17,44 +17,6 @@ Sou desenvolvedor backend com 3 anos de experiência trabalhando com **Java**, S
 
 Aprendo construindo. Por isso este perfil funciona como um **diário de aprendizado**: cada projeto nasceu para eu entender algo novo, e cada README termina com uma seção **"🧠 O que eu aprendi"**, com os conceitos novos, os problemas que enfrentei e o que eu faria diferente hoje.
 
-## 🌱 Aprendendo agora
-
-- 🐍 **Python do zero:** fundamentos da linguagem no [python-lab](https://github.com/JG-OLIVEIRA/python-lab) e projetos práticos com Tkinter e dashboards de dados
-- ⚛️ **TypeScript e Next.js:** aplicações full stack com Supabase, testes com Vitest e Playwright
-- 🤖 **Desenvolvimento com IA:** usar o Claude Code no fluxo de trabalho e colocar IA dentro dos produtos, como no [budget-tracker](https://github.com/JG-OLIVEIRA/budget-tracker)
-
-## 🗺️ Minha jornada
-
-Cada etapa abaixo é um degrau: o que eu construí e o que aquilo me ensinou.
-
-## Java
-
-### 1. Primeiros passos com Spring Boot
-**[planner-api](https://github.com/JG-OLIVEIRA/planner-api)**, feito durante o Next Level Week.
-> Estrutura de uma API REST com Spring Boot: controllers, repositórios com Spring Data JPA e migrações de banco com Flyway.
-
-### 2. Segurança e infraestrutura 
-**[auth-service](https://github.com/JG-OLIVEIRA/auth-service)** e **[auth-service-infra](https://github.com/JG-OLIVEIRA/auth-service-infra)**
-> Aprendi como funcionam tokens JWT, opacos e criptografados, controle de acesso por papéis e como subir infraestrutura na AWS (EC2, ECR e S3) com Terraform.
-
-### 3. Microsserviços e mensageria
-**[email-service](https://github.com/JG-OLIVEIRA/email-service)** · **[product-service](https://github.com/JG-OLIVEIRA/product-service)** · **[order-service](https://github.com/JG-OLIVEIRA/order-service)** · **[inventory-service](https://github.com/JG-OLIVEIRA/inventory-service)** · **[api-gateway](https://github.com/JG-OLIVEIRA/api-gateway)** · **[notification-service](https://github.com/JG-OLIVEIRA/notification-service)**
-> Aprendi a dividir um sistema em serviços independentes, a comunicar por eventos com RabbitMQ e Kafka, a definir contratos de eventos com Avro e Schema Registry e a usar circuit breaker para que a falha de um serviço não derrube os outros.
-
-### 4. Juntando tudo numa plataforma
-**[popverse-platform](https://github.com/JG-OLIVEIRA/popverse-platform)**
-> Aprendi a orquestrar vários serviços com Docker Compose e Kubernetes, centralizar a autenticação com Keycloak e enxergar o sistema inteiro com métricas, logs e tracing (Prometheus, Grafana, Loki e Tempo).
-
-### 5. Arquitetura e qualidade de código
-**[currency-converter](https://github.com/JG-OLIVEIRA/currency-converter)** · **[online-book-store](https://github.com/JG-OLIVEIRA/online-book-store)** · **[number-guesser-game](https://github.com/JG-OLIVEIRA/number-guesser-game)**
-> Aprendi arquitetura hexagonal, separando o domínio do framework, a buscar 100% de cobertura de testes com JaCoCo, a consumir APIs externas com WebClient e a criar interfaces desktop com JavaFX.
-
-## Engenharia de Dados e Inteligência Artificial
-
-### 1. Fundamentos
-**[basic-calculator](https://github.com/JG-OLIVEIRA/basic-calculator)** · **[dashboard-world-cup](https://github.com/JG-OLIVEIRA/dashboard-world-cup)** · **[snake-game](https://github.com/JG-OLIVEIRA/snake-game)** · **[weather-app](https://github.com/JG-OLIVEIRA/weather-app)** · **[claude-code-academy](https://github.com/JG-OLIVEIRA/claude-code-academy)** · **[budget-tracker](https://github.com/JG-OLIVEIRA/budget-tracker)** · **[python-lab](https://github.com/JG-OLIVEIRA/python-lab)**
-> Estou aprendendo novas linguagens e ferramentas: Python, JavaScript no navegador, TypeScript com Next.js e Supabase, e desenvolvimento assistido por IA.
-
 ## 🚀 Projetos em destaque
 
 | Projeto | O que é | Stack |
