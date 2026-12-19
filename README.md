@@ -57,7 +57,3 @@ Aprendo construindo. Por isso este perfil funciona como um **diário de aprendiz
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white)
-
-## 📫 Vamos conversar?
-
-Estou aberto a oportunidades como desenvolvedor backend Java. Me chame no [LinkedIn](https://www.linkedin.com/in/jorgegdoliveira) ou por [e-mail](mailto:jorge.gdoliveira8@gmail.com), e veja o que escrevo no [Medium](https://medium.com/@jorge.gdoliveira8).
